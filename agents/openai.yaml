@@ -1,0 +1,7 @@
+interface:
+  display_name: "VS Code File Links"
+  short_description: "Format VS Code Codex file references consistently"
+  default_prompt: "Use $vscode-file-links to format file references for this VS Code Codex session."
+
+policy:
+  allow_implicit_invocation: false
